@@ -62,3 +62,4 @@ Adopt one habit from day one: set the plugin's internal headroom and gain stagin
 Waves and Waves Platinum Bundle are trademarks of their respective owner. Plugin behavior and available tools may vary by bundle version and host application on Windows.
 
 <!-- m:45dc0a7725 -->
+
